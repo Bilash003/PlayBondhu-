@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "978451935547",
+    "project_id": "playbondhu-11cde",
+    "storage_bucket": "playbondhu-11cde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978451935547:android:88aa20df9498713904871e",
+        "android_client_info": {
+          "package_name": "com.example.playbondhu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "978451935547-i9s7cdiqslfnmb2v92eeg5a4la10delc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAYpYA5WK6yN1oblhtycDPJYcxe02RbTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "978451935547-i9s7cdiqslfnmb2v92eeg5a4la10delc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
